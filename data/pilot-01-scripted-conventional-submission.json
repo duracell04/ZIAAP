@@ -1,0 +1,17 @@
+{
+  "submissionId": "scripted-harness-only-v1",
+  "packetId": "pilot-01-conventional-review-v1",
+  "reviewerIdentity": "Synthetic scripted reviewer",
+  "reviewerCapacity": "fixture_only_not_a_lawyer_review",
+  "blindStatus": "scripted_fixture_not_genuinely_blinded",
+  "startedAt": "2026-07-24T10:00:00.000Z",
+  "endedAt": "2026-07-24T10:30:00.000Z",
+  "issues": [
+    { "id": "acceptance-payment-trigger-mismatch", "description": "Deemed acceptance does not trigger payment without a certificate.", "critical": true },
+    { "id": "dependency-delay-causation", "description": "Delay relief depends on causation evidence and notice.", "critical": false },
+    { "id": "workshop-change-control-conflict", "description": "Workshop notes and signed change orders may be treated inconsistently.", "critical": true }
+  ],
+  "questions": ["Should deemed acceptance trigger the milestone payment period?"],
+  "revisions": ["Align the acceptance and milestone payment triggers."],
+  "syntheticHarnessOnly": true
+}

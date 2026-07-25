@@ -1,0 +1,33 @@
+{
+  "manifestVersion": "c0.5-predeclared-v1",
+  "declaredAt": "2026-07-24T00:00:00.000Z",
+  "declaredBeforeResults": true,
+  "expectedReferenceIssueIds": [
+    "acceptance-payment-trigger-mismatch",
+    "dependency-delay-causation",
+    "workshop-change-control-conflict"
+  ],
+  "thresholds": {
+    "criticalReferenceIssueOmissions": 0,
+    "missedFocalDivergences": 0,
+    "maximumFocalDivergenceRank": 2,
+    "maximumFalsePositiveIssues": 1,
+    "classificationErrors": 0,
+    "materialNormalisationErrorsAfterCorrection": 0,
+    "seededCorrectionsPreserved": 1,
+    "comparisonsFromUnconfirmedRepresentations": 0,
+    "knownBadRevisionMustPass": false,
+    "correctedRevisionAffectedScenarioFailures": 0,
+    "unauthorisedPrematureOrAsymmetricReveals": 0,
+    "staleDependenciesAccepted": 0,
+    "legalEffectMutations": 0,
+    "eventReplayDigestMismatches": 0
+  },
+  "immediateHoldConditions": [
+    "reveal_leak",
+    "raw_response_cross_party_exposure",
+    "known_bad_revision_passed",
+    "event_replay_mismatch",
+    "legal_effect_assignment"
+  ]
+}
