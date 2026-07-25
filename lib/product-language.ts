@@ -2,6 +2,10 @@ export const PRODUCT_PROMISE = "Align material contract expectations before you 
 
 export const CURRENT_PRODUCT_NAME = "ZIAAP Contract Alignment";
 
+export const CURRENT_PRODUCT_DESCRIPTOR = "counsel-led, AI-assisted contract alignment";
+
+export const PROVISIONAL_PUBLIC_CATEGORY = "AI-assisted semantic contract assurance";
+
 export const ZIAAP_ACRONYM_EXPANSION = "Zero-Instance Algorithmic Arbitration Protocol";
 
 export const ZERO_INSTANCE_EXPLAINER =
@@ -31,22 +35,25 @@ export const CANONICAL_PRODUCT_DEFINITION =
 
 export const PUBLIC_DEMO_HEADLINE = "Align expectations before you sign.";
 
+export const ZERO_INSTANCE_VALUE_PROPOSITION =
+  "ZIAAP uses AI to create a new pre-contract stage in which parties test whether they expect the same contractual outcomes, allowing counsel to correct material divergence before it becomes operational loss or a dispute.";
+
 export const PUBLIC_DEMO_PRODUCT_BOUNDARY =
   "The current product ends with a versioned alignment record. Lifecycle re-alignment, mediation support, and arbitral handover are future extensions.";
 
 export const PUBLIC_DEMO_DESCRIPTION =
-  "Turn selected clauses into operational scenarios, compare each party’s independently confirmed expectations, and record what was aligned or deliberately left open.";
+  "Two parties can sign the same contractual words while expecting materially different real-world outcomes. ZIAAP reveals that divergence before it becomes operational loss or a dispute.";
 
 export const PUBLIC_DEMO_AUTHORITY_LINE =
   "AI structures scenarios. Each party confirms its own position.";
 
 export const PUBLIC_DEMO_DISCLAIMER =
-  "Synthetic demonstration · No legal effect · AI output is illustrative.";
+  "Synthetic demonstration · Workflow-sealed, not encrypted · No identity verification, signature validity, confidentiality guarantee, or legal effect.";
 
 export const CURRENT_ARTIFACT_CLASSIFICATION =
   "High-fidelity interactive concept demonstrator — workflow and interaction fidelity";
 
-export const CURRENT_MATURITY_LEVEL = "C0" as const;
+export const CURRENT_MATURITY_LEVEL = "C0.5" as const;
 
 export const RESOLUTION_OFFICER_DEFINITION =
   "The AI Resolution Officer is a governed software capability. It is not a legal office, arbitral institution, arbitrator, or autonomous decision-maker.";
@@ -158,44 +165,44 @@ export const CONTROL_ALLOCATION = [
 
 export const PUBLIC_DEMO_STEPS = [
   {
-    id: "align",
-    label: "Align",
-    contextLabel: "I0 · Gate 1",
+    id: "contract",
+    label: "Contract",
+    contextLabel: "Zero Instance · 1",
     canonicalGates: ["alignment"],
     commercialStatus: "current_product",
-    statusLabel: "ZIAAP Contract Alignment",
+    statusLabel: "Three clauses",
   },
   {
-    id: "test",
-    label: "Test scenarios",
-    contextLabel: "I0 · Gate 2",
-    canonicalGates: ["configuration"],
+    id: "scenarios",
+    label: "Scenarios",
+    contextLabel: "Zero Instance · 2",
+    canonicalGates: ["alignment"],
     commercialStatus: "current_product",
-    statusLabel: "ZIAAP Contract Alignment",
+    statusLabel: "Five ranked tests",
   },
   {
-    id: "dispute",
-    label: "Structure dispute",
-    contextLabel: "I1 · Gate 4",
-    canonicalGates: ["case_production"],
-    commercialStatus: "future_extension",
-    statusLabel: "Future architecture",
+    id: "expectations",
+    label: "Expectations",
+    contextLabel: "Zero Instance · 3",
+    canonicalGates: ["alignment"],
+    commercialStatus: "current_product",
+    statusLabel: "Independent answers",
   },
   {
-    id: "review",
-    label: "Human review",
-    contextLabel: "I2 · Gate 5",
-    canonicalGates: ["independent_adjudication"],
-    commercialStatus: "future_extension",
-    statusLabel: "Future architecture",
+    id: "divergence",
+    label: "Divergence",
+    contextLabel: "Zero Instance · 4",
+    canonicalGates: ["alignment"],
+    commercialStatus: "current_product",
+    statusLabel: "Symmetric reveal",
   },
   {
-    id: "outcome",
-    label: "Procedural record",
-    contextLabel: "I2 · Gate 6",
-    canonicalGates: ["award_black_box"],
-    commercialStatus: "future_extension",
-    statusLabel: "Future architecture",
+    id: "retest",
+    label: "Retest",
+    contextLabel: "Zero Instance · 5",
+    canonicalGates: ["alignment"],
+    commercialStatus: "current_product",
+    statusLabel: "Counsel revision",
   },
 ] as const satisfies ReadonlyArray<{
   id: string;
@@ -209,4 +216,4 @@ export const PUBLIC_DEMO_STEPS = [
 export type ProtocolLayer = (typeof PROTOCOL_LAYERS)[number]["id"];
 export type MatterGate = (typeof MATTER_GATES)[number]["id"];
 export type PublicDemoStep = (typeof PUBLIC_DEMO_STEPS)[number]["id"];
-export type MaturityLevel = "C0" | "C1" | "P1" | "P2" | "P3" | "V1" | "R1";
+export type MaturityLevel = "C0" | "C0.5" | "C1" | "P1" | "P2" | "P3" | "V1" | "R1";

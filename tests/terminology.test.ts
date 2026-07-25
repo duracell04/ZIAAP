@@ -7,6 +7,7 @@ import {
   CATEGORY_THESIS,
   CURRENT_ARTIFACT_CLASSIFICATION,
   CURRENT_MATURITY_LEVEL,
+  CURRENT_PRODUCT_DESCRIPTOR,
   CURRENT_PRODUCT_NAME,
   DIGITAL_TWIN_BOUNDARY,
   MATTER_GATES,
@@ -19,6 +20,7 @@ import {
   PUBLIC_DEMO_HEADLINE,
   PUBLIC_DEMO_PRODUCT_BOUNDARY,
   PUBLIC_DEMO_STEPS,
+  PROVISIONAL_PUBLIC_CATEGORY,
   PRODUCT_PROMISE,
   RESOLUTION_OFFICER_DEFINITION,
   ZERO_INSTANCE_EXPLAINER,
@@ -48,11 +50,8 @@ const activeNarrativeFiles = [
   "components/opening-experience.tsx",
   "components/minimal-demo-opening.tsx",
   "components/minimal-demo-shell.tsx",
-  "components/minimal-align-screen.tsx",
-  "components/minimal-test-screen.tsx",
-  "components/minimal-dispute-screen.tsx",
-  "components/minimal-review-screen.tsx",
-  "components/minimal-outcome-screen.tsx",
+  "components/minimal-demo-stage.tsx",
+  "components/pilot-reviewer.tsx",
   "app/layout.tsx",
   "lib/product-language.ts",
 ];
@@ -77,7 +76,9 @@ describe("canonical product language", () => {
     expect(NEUTRALITY_PRINCIPLE).toContain("does not exercise mediation");
     expect(NEUTRALITY_PRINCIPLE).toContain("adjudicative");
     expect(CURRENT_ARTIFACT_CLASSIFICATION.toLowerCase()).toContain("workflow and interaction fidelity");
-    expect(CURRENT_MATURITY_LEVEL).toBe("C0");
+    expect(CURRENT_MATURITY_LEVEL).toBe("C0.5");
+    expect(CURRENT_PRODUCT_DESCRIPTOR).toBe("counsel-led, AI-assisted contract alignment");
+    expect(PROVISIONAL_PUBLIC_CATEGORY).toBe("AI-assisted semantic contract assurance");
     expect(RESOLUTION_OFFICER_DEFINITION).toContain("not a legal office");
   });
 
@@ -113,32 +114,33 @@ describe("canonical product language", () => {
     expect(read("components/demo-workspace.tsx")).toContain("MATTER_GATES.map");
   });
 
-  it("marks the public walkthrough as two current steps and three future extensions", () => {
+  it("marks all five buyer steps as the current narrow contract-alignment product", () => {
     expect(PUBLIC_DEMO_HEADLINE).toBe("Align expectations before you sign.");
     expect(PUBLIC_DEMO_PRODUCT_BOUNDARY).toContain("current product ends with a versioned alignment record");
-    expect(PUBLIC_DEMO_DESCRIPTION).toContain("operational scenarios");
+    expect(PUBLIC_DEMO_DESCRIPTION).toContain("materially different real-world outcomes");
     expect(PUBLIC_DEMO_AUTHORITY_LINE).toBe("AI structures scenarios. Each party confirms its own position.");
-    expect(PUBLIC_DEMO_DISCLAIMER).toBe("Synthetic demonstration · No legal effect · AI output is illustrative.");
+    expect(PUBLIC_DEMO_DISCLAIMER).toContain("Workflow-sealed, not encrypted");
+    expect(PUBLIC_DEMO_DISCLAIMER).toContain("No identity verification");
     expect(PUBLIC_DEMO_STEPS.map((step) => step.label)).toEqual([
-      "Align",
-      "Test scenarios",
-      "Structure dispute",
-      "Human review",
-      "Procedural record",
+      "Contract",
+      "Scenarios",
+      "Expectations",
+      "Divergence",
+      "Retest",
     ]);
     expect(PUBLIC_DEMO_STEPS.map((step) => step.commercialStatus)).toEqual([
       "current_product",
       "current_product",
-      "future_extension",
-      "future_extension",
-      "future_extension",
+      "current_product",
+      "current_product",
+      "current_product",
     ]);
     expect(PUBLIC_DEMO_STEPS.flatMap((step) => step.canonicalGates)).toEqual([
       "alignment",
-      "configuration",
-      "case_production",
-      "independent_adjudication",
-      "award_black_box",
+      "alignment",
+      "alignment",
+      "alignment",
+      "alignment",
     ]);
     expect(PUBLIC_DEMO_STEPS.flatMap((step) => step.canonicalGates)).not.toContain(
       "appointment_configuration_freeze",
@@ -243,8 +245,8 @@ describe("canonical product language", () => {
 
     const claims = read("docs/product/claims-register.md");
     const claimRows = claims.split(/\r?\n/).filter((line) => /^\| CL-\d{3} \|/.test(line));
-    expect(claimRows).toHaveLength(29);
-    for (const id of ["CL-025", "CL-026", "CL-027", "CL-028", "CL-029"]) {
+    expect(claimRows).toHaveLength(34);
+    for (const id of ["CL-025", "CL-026", "CL-027", "CL-028", "CL-029", "CL-030", "CL-031", "CL-032", "CL-033", "CL-034"]) {
       expect(claims).toContain(`| ${id} |`);
     }
     for (const row of claimRows) {

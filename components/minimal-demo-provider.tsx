@@ -1,52 +1,88 @@
 "use client";
 
-import { createContext, useContext, useEffect, useReducer, useSyncExternalStore, type Dispatch, type ReactNode } from "react";
-import {
-  MINIMAL_DEMO_STORAGE_KEY,
-  createMinimalDemoState,
-  minimalDemoReducer,
-  minimalDemoStateSchema,
-  type MinimalDemoAction,
-  type MinimalDemoState,
-} from "@/lib/minimal-demo";
+import { createContext, useCallback, useContext, useEffect, useRef, useState, type ReactNode } from "react";
+import type { PilotDemoStageId } from "@/lib/pilot/public";
+import type { ActorMatterProjection } from "@/lib/pilot/schemas";
+
+type PilotApiSuccess = {
+  ok: true;
+  matterId?: string;
+  projection: ActorMatterProjection;
+};
+
+type PilotApiFailure = { ok: false; message: string };
 
 type MinimalDemoContextValue = {
-  state: MinimalDemoState;
-  dispatch: Dispatch<MinimalDemoAction>;
-  hydrated: boolean;
+  matterId?: string;
+  projection?: ActorMatterProjection;
+  busy: boolean;
+  error?: string;
+  reset: () => Promise<boolean>;
+  advance: (stage: PilotDemoStageId) => Promise<ActorMatterProjection | undefined>;
+  clearError: () => void;
 };
 
 const MinimalDemoContext = createContext<MinimalDemoContextValue | null>(null);
 
-function subscribeToClientHydration() {
-  return () => undefined;
-}
-
-function initializeMinimalDemoState() {
-  if (typeof window === "undefined") return createMinimalDemoState();
-  const stored = window.sessionStorage.getItem(MINIMAL_DEMO_STORAGE_KEY);
-  if (!stored) return createMinimalDemoState();
-  try {
-    const parsed = minimalDemoStateSchema.safeParse(JSON.parse(stored));
-    if (parsed.success) return parsed.data;
-  } catch {
-    // Invalid or outdated browser state is cleared below.
-  }
-  window.sessionStorage.removeItem(MINIMAL_DEMO_STORAGE_KEY);
-  return createMinimalDemoState();
+async function decode(response: Response): Promise<PilotApiSuccess> {
+  const payload = await response.json() as PilotApiSuccess | PilotApiFailure;
+  if (!response.ok || !payload.ok) throw new Error(payload.ok ? "Pilot request failed." : payload.message);
+  return payload;
 }
 
 export function MinimalDemoProvider({ children }: { children: ReactNode }) {
-  const [state, dispatch] = useReducer(minimalDemoReducer, undefined, initializeMinimalDemoState);
-  const hydrated = useSyncExternalStore(subscribeToClientHydration, () => true, () => false);
+  const [matterId, setMatterId] = useState<string>();
+  const [projection, setProjection] = useState<ActorMatterProjection>();
+  const [busy, setBusy] = useState(true);
+  const [error, setError] = useState<string>();
+  const initialised = useRef(false);
+
+  const reset = useCallback(async () => {
+    setBusy(true);
+    setError(undefined);
+    try {
+      const payload = await decode(await fetch("/api/pilot/demo", { method: "POST", cache: "no-store" }));
+      setMatterId(payload.matterId ?? payload.projection.matterId);
+      setProjection(payload.projection);
+      return true;
+    } catch (caught) {
+      setError(caught instanceof Error ? caught.message : "The synthetic protocol could not be reset.");
+      return false;
+    } finally {
+      setBusy(false);
+    }
+  }, []);
 
   useEffect(() => {
-    if (!hydrated) return;
-    window.sessionStorage.setItem(MINIMAL_DEMO_STORAGE_KEY, JSON.stringify(state));
-  }, [hydrated, state]);
+    window.sessionStorage.removeItem("ziaap:minimal-demo:v1");
+    if (initialised.current) return;
+    initialised.current = true;
+    void reset();
+  }, [reset]);
+
+  const advance = useCallback(async (stage: PilotDemoStageId) => {
+    if (!matterId) return undefined;
+    setBusy(true);
+    setError(undefined);
+    try {
+      const payload = await decode(await fetch(`/api/pilot/demo/${matterId}/advance`, {
+        method: "POST",
+        cache: "no-store",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({ stage }),
+      }));
+      setProjection(payload.projection);
+      return payload.projection;
+    } catch (caught) {
+      setError(caught instanceof Error ? caught.message : "The synthetic protocol could not advance.");
+      return undefined;
+    } finally {
+      setBusy(false);
+    }
+  }, [matterId]);
 
   return (
-    <MinimalDemoContext.Provider value={{ state, dispatch, hydrated }}>
+    <MinimalDemoContext.Provider value={{ matterId, projection, busy, error, reset, advance, clearError: () => setError(undefined) }}>
       {children}
     </MinimalDemoContext.Provider>
   );
