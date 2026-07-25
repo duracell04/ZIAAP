@@ -1,8 +1,8 @@
 # ZIAAP Product Charter
 
-**Version:** 1.6
+**Version:** 1.7
 
-**Current maturity:** C0 — interactive concept demonstrator
+**Current maturity:** C0.5 — lawyer-supervised executable vertical slice
 
 **Status:** Product direction approved 2026-07-24; legal-framing, privacy,
 security, market, usability and production review pending
@@ -19,7 +19,7 @@ The sole active wedge is scenario-based pre-signature alignment for three to
 five high-impact clauses in complex enterprise systems-integration MSAs. The
 [Pilot 01 Protocol](product/pilot-01-protocol.md) controls the product boundary,
 state machine, legal-status schedule, neutrality charter and measurement
-framework. It specifies research and runs none.
+framework. C0.5 executes the synthetic protocol and runs no live research.
 
 ### Category thesis
 
@@ -40,6 +40,12 @@ Parties control their submissions, confirmations and bilateral dispositions,
 and properly authorised humans retain consequential decisions. A model cannot
 reveal sealed responses, commit state, assign legal status or lock a version.
 
+C0.5 implements this boundary with a required deterministic fixture adapter,
+an optional synthetic-only hosted adapter and a contract-only local/private
+mock. The architecture is provider-flexible, protocol-authoritative and
+model-version-specific; current local or confidential deployment is not
+claimed.
+
 ### Staged architecture and neutrality
 
 Lifecycle re-alignment, purpose-segregated mediation and structured handover to
@@ -55,19 +61,20 @@ access and economics that do not depend on platform use or outcome.
 ## Current artifact
 
 The repository is a **high-fidelity interactive concept demonstrator**, where
-high fidelity refers specifically to workflow and interaction fidelity. It uses
-synthetic data, client-local resettable state, curated fixtures, and optional
-live-unverified execution. It is not an externally validated system, legal
+high fidelity refers specifically to workflow and interaction fidelity. C0.5
+adds a server-authoritative, process-local executable slice using synthetic
+data, deterministic fixtures and optional synthetic-only hosted execution. It
+is not an externally validated system, legal
 appointment, operative award process, production arbitration service, or
 predictor of a future dispute result.
 
 The official current-artifact description is:
 
-> ZIAAP is a C0 high-fidelity interactive concept demonstrator, where high
+> ZIAAP is a C0.5 lawyer-supervised executable vertical slice, where high
 > fidelity is limited to workflow and interaction. It uses synthetic,
-> resettable, simulation-only state to illustrate contract alignment and a
-> deferred human-controlled lifecycle. It is not an implemented Contract
-> Alignment product, confidential matter system, legal service, pilot,
+> resettable, simulation-only state to execute contract alignment and preserve a
+> deferred human-controlled lifecycle. It is not a production Contract
+> Alignment product, confidential matter system, legal service, live pilot,
 > appointment, award process or externally validated system.
 
 ## Product thesis
@@ -111,19 +118,19 @@ explicit system permissions, workflow boundaries, escalation rules and
 invalidation conditions. “Machine-enforceable” refers only to software runtime
 permissions and guards, not legal enforcement.
 
-## Hyper-minimal public concept experiment
+## Executable public walkthrough
 
 The repository also contains a deterministic public walkthrough at `/demo`.
-It is a comprehension experiment, not a new maturity level, implemented product
-or replacement for the canonical gates.
+It is a comprehension surface for C0.5, not a production product, live pilot or
+replacement for the canonical gates.
 
 Its approved public hierarchy is:
 
 > **Align expectations before you sign.**
 
-> Turn selected clauses into operational scenarios, compare each party's
-> independently confirmed expectations, and record what was aligned or
-> deliberately left open.
+> Two parties can sign the same contractual words while expecting materially
+> different real-world outcomes. ZIAAP reveals that divergence before it becomes
+> operational loss or a dispute.
 
 > **AI structures scenarios. Each party confirms its own position.**
 
@@ -132,19 +139,19 @@ steps:
 
 | Public step | Canonical gate projection |
 |---|---|
-| Align | Gate 1 · Alignment · current product |
-| Test scenarios | Gate 2 · Configuration · current product |
-| Structure dispute | Gate 4 · Case Production · future extension |
-| Human review | Gate 5 · Independent Adjudication · future extension |
-| Procedural record | Gate 6 · Simulated Outcome & Procedural Black Box · future extension |
+| Contract | Pilot 01 document and clause scope |
+| Scenarios | Pilot 01 materiality and scenario approval |
+| Expectations | Independent sealed answers and confirmation |
+| Divergence | Symmetric reveal and classification |
+| Retest | Counsel revision, failed/passing retest and record |
 
 This projection changes information architecture only. It does not create new
 legal, technical or lifecycle authority.
 
-The public walkthrough uses one synthetic SaaS clause, deterministic
-client-local state, curated source excerpts, one party objection and one
-simulated human modification. It makes no external model call and creates no
-identity, appointment, signature, decision, award or legal effect.
+The public walkthrough uses one internally authored systems-integration pack,
+process-local event state, three clauses, five scenarios and two counsel
+revisions. Required execution uses no external model. It creates no identity,
+appointment, valid signature, decision, award or legal effect.
 
 Commercial-value statements in the walkthrough are hypotheses for unfamiliar
 reader research. They are not evidence that the concept reduces cost, time,

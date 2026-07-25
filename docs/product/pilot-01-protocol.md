@@ -4,9 +4,9 @@
 
 **Decision date:** 2026-07-24, Europe/Zurich
 
-**Status:** Canonical product and validation specification; no pilot activity,
-product implementation, legal approval or market evidence is authorised or
-created by this document
+**Status:** Canonical product and validation specification. C0.5 implements an
+internally authored synthetic executable slice; no live pilot activity, legal
+approval, market evidence or buyer recruitment is authorised.
 
 **Initial product:** ZIAAP Contract Alignment
 
@@ -15,6 +15,51 @@ agreements and their statements of work, specifications, schedules and
 change-control records
 
 ## 1. Decision, purpose and boundary
+
+### C0.5 implementation amendment — 2026-07-26
+
+C0.5 proves protocol execution without changing the live-pilot gate. The
+process-local server runtime executes:
+
+```text
+MATTER_CREATED
+→ PAYMENT_CONFIRMED
+→ BUYER_AUTHORITY_CONFIRMED
+→ COUNTERPARTY_INVITED
+→ BILATERAL_PARTICIPATION_CONFIRMED
+→ DOCUMENT_VERSION_LOCKED
+→ CLAUSES_SELECTED
+→ SCENARIOS_APPROVED
+→ RESPONSES_SEALED
+→ NORMALISATIONS_CONFIRMED
+→ REVEAL_AUTHORISED
+→ SYMMETRIC_REVEAL
+→ DIVERGENCES_CLASSIFIED
+→ REVISION_DRAFTED
+→ REVISION_RETESTED
+→ ACKNOWLEDGMENT_SIGNED
+→ MATTER_CLOSED
+```
+
+The success fixture uses MSA v12, SOW v7, Acceptance Schedule v4,
+Responsibility Matrix v3, Change-Control Schedule v5 and Milestone-Payment
+Schedule v2. It selects exactly three clauses and five scenarios. Scenario
+states are `DIVERGENT`, `ALIGNED`, `DRAFTING_ERROR`,
+`INSUFFICIENT_INFORMATION` and `CONSCIOUSLY_OPEN`; every scenario remains
+`pending_expert_review`.
+
+Counsel revision 1 fails because the certificate/payment dependency remains
+ambiguous. Revision 2 aligns acceptance, deemed acceptance, certificate and
+payment triggers, then passes the affected scenario. Unrelated conscious
+openness and insufficient-information states remain unchanged. The final
+synthetic acknowledgments use `synthetic_test_only` and `legalEffect: none`.
+
+The predeclared evaluation manifest and conventional-review packet are
+committed before results. The scripted submission tests the harness only. A
+genuine blinded lawyer review and named expert approval are pending. Therefore:
+
+> **NOT READY to recruit a buyer; the executable protocol is ready for expert
+> and conventional-baseline review.**
 
 ZIAAP will pursue one initial commercial wedge:
 
@@ -32,10 +77,10 @@ Pilot 01 is specified to test one primary question:
 > expected contractual outcomes that the parties and their advisers had not
 > already identified, and was the discovery worth the process cost?**
 
-The current repository remains a C0 synthetic, client-local, resettable concept
-demonstrator. This protocol does not implement the workflow, accept confidential
-contracts, recruit participants, run retrospective matters, start live shadow
-pilots, test prices or confer legal effect.
+The current repository is a C0.5 synthetic, process-local, resettable executable
+vertical slice. It does not accept confidential contracts, recruit
+participants, run retrospective matters, start live shadow pilots, test prices
+or confer legal effect.
 
 ### Active product hierarchy
 

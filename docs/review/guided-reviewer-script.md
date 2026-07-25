@@ -1,8 +1,8 @@
 # ZIAAP Contract Alignment Guided Reviewer Script
 
 > Protocol only; no reviewer recruitment or evidence is authorised. This
-> script covers the C0 opening and the preserved expert reference at
-> `/reference`. The four-minute `/demo` uses the
+> script covers the C0.5 buyer flow, reviewer mode and preserved expert
+> reference at `/reference`. The two-minute `/demo` uses the
 > [public comprehension script](public-demo-comprehension-script.md).
 
 ## Purpose
@@ -32,7 +32,7 @@ Record whether the reviewer identifies:
 
 - Contract Alignment for systems-integration MSAs as the current wedge;
 - Computational Private Ordering as a broader category thesis;
-- current C0 simulation versus proposed Pilot 01;
+- C0.5 synthetic executable slice versus a live Pilot 01;
 - parties as controllers of their own positions and any bilateral disposition;
 - model output as a proposal rather than an authoritative transition;
 - OpCo and facilitators as non-neutral roles; and
@@ -44,6 +44,19 @@ Ask the reviewer to trace clause selection, scenario approval, independent
 responses, confirmation or correction, symmetric reveal and a disposition.
 Ask why original and AI-normalised text must remain separate, why results
 default to non-binding and what external act would be needed for incorporation.
+
+Ask the reviewer to identify the focal acceptance/payment divergence, explain
+why the first revision failed and state what changed in the passing second
+revision. Confirm the buyer story remains understandable without opening
+reviewer mode.
+
+## 2A. Reviewer mode
+
+Open `/demo/reviewer`. Ask the reviewer to distinguish role-filtered
+projections, safe event metadata, dependency edges, model execution envelopes,
+guard outcomes and the predeclared synthetic score. Confirm they understand
+that exact replay and passing fixture tests do not establish legal validity,
+security, expert approval, superiority or buyer readiness.
 
 ## 3. Pilot 01 protocol
 
@@ -61,9 +74,10 @@ public product.
 
 ## 5. Failure and reset
 
-Use a declared live action in the default disabled environment. Ask whether a
-fixture was silently substituted and how the reviewer recovers. Reset and
-confirm initial state.
+Use a controlled test to interrupt one advance request. Ask whether the visible
+network failure is confused with domain success. Retry, use Back/Forward, then
+reset. Confirm the previous process-local matter and obsolete browser session
+state do not resume as authoritative state.
 
 ## 6. Close
 

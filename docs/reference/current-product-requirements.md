@@ -1,6 +1,6 @@
 # Current Concept Product Requirements
 
-> Normative requirements for the current C0 implementation. The
+> Normative requirements for the current C0.5 implementation. The
 > [Pilot 01 Protocol](../product/pilot-01-protocol.md) controls the current
 > product and proposed validation design. The
 > [operating model](../product/operating-model.md) controls deferred I0-I2
@@ -20,21 +20,22 @@ mistaking:
 - superseded partner-ownership, pricing and category-first hypotheses for
   current company facts.
 
-The repository remains a high-fidelity interactive concept demonstrator, where
-high fidelity is limited to workflow and interaction fidelity. It contains no
-confidential contracts, pilot participants or legally effective actions.
+The repository is a lawyer-supervised executable vertical slice, where high
+fidelity remains limited to workflow and interaction fidelity. It contains no
+confidential contracts, live pilot participants or legally effective actions.
 
 ## 2. Current product and Pilot 01
 
 The current product is a scenario-based pre-signature alignment workflow for
-complex enterprise systems-integration MSAs. It selects three to five clauses,
-develops five to ten economically consequential scenarios, collects and
+complex enterprise systems-integration MSAs. C0.5 selects exactly three clauses,
+uses exactly five economically consequential synthetic scenarios, collects and
 confirms sealed independent responses, reveals material divergence
 symmetrically and produces a versioned, legally typed record.
 
-Every meaningful state transition requires an attributable human act. Model
-output is always a proposal. It cannot reveal responses, change authoritative
-state, assign legal status or lock a version.
+Every meaningful state transition requires an authorised synthetic actor act.
+Model output is always a proposal. It cannot reveal responses, change
+authoritative state, assign legal status or lock a version. Counsel approval is
+separate from party acknowledgment.
 
 All Pilot 01 outputs default to non-binding. An interpretive annex or
 incorporated term requires a separate external adoption act by authorised
@@ -66,27 +67,29 @@ commercial product.
 
 ## 4. Public experience
 
-The root redirects to `/demo`, which remains a deterministic five-step
-projection:
+The root redirects to `/demo`, which exposes five buyer screens powered by the
+server-authoritative synthetic runtime:
 
 | Public step | Architecture projection | Commercial status |
 |---|---|---|
-| Align | Gate 1 | Current product |
-| Test scenarios | Gate 2 | Current product |
-| Structure dispute | Gate 4 | Future extension |
-| Human review | Gate 5 | Future extension |
-| Procedural record | Gate 6 | Future extension |
+| Contract | Pilot 01 clause selection | Current product |
+| Scenarios | Pilot 01 materiality and approval | Current product |
+| Expectations | Pilot 01 sealed response and confirmation | Current product |
+| Divergence | Pilot 01 symmetric reveal and classification | Current product |
+| Retest | Pilot 01 counsel revision and retest | Current product |
 
-Gate 3 is not implied to be part of the current public product. The legal
-appointment interaction is unavailable in the public simulation. Public
-routes, the `MinimalDemoState` v1 schema, golden case, source drawer,
-one-action progression, session persistence, Back/Forward behavior and offline
-execution remain stable.
+Gate 3 and later I1/I2 work are not implied to be part of the current product.
+The legal appointment interaction is unavailable in the public slice.
+`/demo/reviewer` contains state, access, event, dependency, guard, evaluation
+and provenance detail. Old stage URLs redirect to `/demo`; `MinimalDemoState`
+session data is discarded and is never authoritative.
 
 ## 5. State requirements
 
 - Existing `ContractState` lifecycle statuses remain operational-readiness
   state for the preserved demonstrator.
+- `PilotMatter` is the separate C0.5 authoritative runtime and is reconstructed
+  from immutable events in process memory.
 - `getActiveMatterGate` and `getGateReadiness` remain pure projections.
 - `buildStructuredCaseState` is the primary deferred case projection.
 - `buildReasoningMemorandumInput` excludes sealed settlement content.
@@ -94,9 +97,8 @@ execution remain stable.
   private fictional deliberation text.
 - Behavior-affecting configuration changes invalidate manifests, dispute
   binding and downstream reasoning artifacts.
-- Any future Pilot 01 implementation must preserve original and normalised text
-  as separate immutable objects and use the legal-status fields in the Pilot
-  01 Protocol.
+- C0.5 preserves original, proposed and confirmed representations as separate
+  objects, rejects stale dependencies and fixes runtime legal effect to `none`.
 
 ## 6. Authority requirements
 

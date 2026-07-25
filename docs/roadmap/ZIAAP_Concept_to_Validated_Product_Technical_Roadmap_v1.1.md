@@ -10,7 +10,12 @@
 
 **Target product model:** ZIAAP Contract Alignment, beginning with scenario-based pre-signature alignment for selected high-impact clauses in complex enterprise systems-integration MSAs.
 
-**Current boundary:** The current repository remains C0 and does not implement or run Pilot 01. Lifecycle re-alignment, segregated mediation, arbitral handover and partner ownership are deferred hypotheses. The [Pilot 01 Protocol](../product/pilot-01-protocol.md) controls the active specification.
+**Current boundary:** The repository now implements C0.5, a synthetic,
+process-local executable slice of Pilot 01. It is not a live pilot, production
+service or completion of Sprints 1–19. Lifecycle re-alignment, Rapid Dispute
+Stabilisation, mediation, arbitral handover and partner ownership remain
+deferred hypotheses. The [Pilot 01 Protocol](../product/pilot-01-protocol.md)
+controls the active specification.
 
 ---
 
@@ -27,6 +32,7 @@ The roadmap therefore uses the following maturity ladder:
 | Level | Name | Evidence required | Planned milestone |
 |---|---|---|---|
 | C0 | Interactive concept demonstrator | Coherent three-layer, six-gate journey, synthetic fixtures, honest limitations | Current state |
+| C0.5 | Lawyer-supervised executable vertical slice | Server-authoritative synthetic events, guarded bilateral transitions, role projections, revision/retest and evaluation harness | Current authorised pre-prototype milestone |
 | C1 | Review-grade concept demonstrator | Canonical state, truthful artifacts, structured contract integrity, clear funding roadmap | Sprint 4 |
 | P1 | Functional proof of concept | Real persistence, separate parties, real systems-integration inputs and live divergence proposals | Sprint 9 |
 | P2 | Testable Contract Alignment prototype | Sealed responses, confirmation, scenario comparison, typed legal status and exact version integrity | Sprint 19 |
@@ -2069,18 +2075,16 @@ Material product decisions should be approved through a lightweight Product and 
 
 ## 16. Immediate next action
 
-The immediate objective is to accept and merge the implemented Sprint 0 concept baseline. This produces the best near-term funding artifact because it:
+The authorised objective is C0.5: prove that the narrow Pilot 01 protocol can
+execute on internally authored synthetic material. The milestone ends after the
+event-sourced flow, buyer/reviewer surfaces, automated evidence, predeclared
+score and explicit recruitment recommendation are reviewed.
 
-- calls the current work a concept demonstrator with high workflow and interaction fidelity;
-- preserves the ingenious full lifecycle;
-- repairs the credibility defects identified by the audit;
-- leads with testing the dispute-resolution system before signing;
-- shows the arbitrator-on-steroids vision; and
-- makes every unbuilt capability a precise funded work package rather than a vague promise.
-
-Complete machine verification, product/founder approval, legal-framing and authority-boundary review, and two unfamiliar-reader reviews without fabricating evidence. Merge the accepted concept baseline only after those requirements have actual evidence.
-
-Sprints 1 to 34 remain provisional, funding-dependent future development. The existing later-stage interface is a design reference, not completed Sprint 4 capability. Do not plan prototype architecture, create a Sprint 1 branch or implement later capabilities until an angel-financing decision and a new prototype charter formally authorise that phase.
+Named systems-integration expert approval and a genuine blinded conventional
+lawyer review are the next evidence activities. Until both and the legal,
+security, insurance and authority prerequisites are approved, the repository is
+**not ready to recruit a buyer**. Sprints 1–34 remain provisional and no live
+shadow negotiation is authorised.
 
 ---
 
@@ -2091,6 +2095,7 @@ Sprints 1 to 34 remain provisional, funding-dependent future development. The ex
 | Sprint | Status | Treatment |
 |---|---|---|
 | Sprint 0 | Implemented; formal human acceptance pending | Complete acceptance and merge the concept baseline |
+| C0.5 milestone | Executable synthetic slice implemented; evidence gates pending | Review the intentional diff, tests, expert scenarios and conventional baseline |
 | Sprints 1 to 3 | Precursor logic only | Provisional, funding-dependent prototype development |
 | Sprint 4 | Partial interface precursor | Design reference only during the concept-demonstrator phase |
 | Sprints 5 to 34 | Not implemented | Provisional strategic roadmap only |
@@ -2099,19 +2104,22 @@ Repository UI or logic that resembles a later story does not establish that the 
 
 ### 17.2 One-stage-at-a-time execution
 
-The roadmap is a strategic dependency and funding map, not a single executable task. Authorise one evidence stage at a time. The current authorised work is Sprint 0 acceptance only:
+The roadmap is a strategic dependency and funding map, not a single executable
+task. C0.5 is the sole authorised implementation milestone:
 
-- restore frozen dependencies and run the complete machine-verification suite;
+- run the complete machine and browser-verification suite;
 - record exact technical results and environment failures;
-- collect actual product/founder, legal-framing and unfamiliar-reader evidence;
-- keep blank templates visibly pending; and
-- merge only the accepted concept baseline.
+- collect actual expert scenario and blinded conventional-review evidence;
+- keep blank legal, security, insurance and authority items visibly pending; and
+- stop before recruitment, Sprint 1 or downstream I1/I2 work.
 
 Machine verification does not establish external comprehension, legal validity, enforceability, security, production readiness or validation.
 
 ### 17.3 Prototype funding boundary
 
-After the accepted concept baseline is merged, further technical implementation stops. Sprints 1 to 34 remain provisional until an angel-financing decision authorises a prototype phase and a new prototype charter defines its scope, evidence requirements and sequencing.
+After C0.5 review, further technical implementation stops. Sprints 1 to 34
+remain provisional until a separate decision authorises a prototype phase and a
+new charter defines scope, evidence requirements and sequencing.
 
 Do not automatically plan Sprint 1, create a Sprint 1 branch or treat the current Sprint 4 interface precursor as completed capability. The future prototype plan may use this roadmap for dependency context, but it must be separately authorised.
 

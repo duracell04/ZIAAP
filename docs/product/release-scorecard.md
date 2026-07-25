@@ -1,10 +1,20 @@
 # ZIAAP Release Scorecard
 
-**Version:** 1.5
+**Version:** 1.6
 
-**Current decision:** ZIAAP Contract Alignment selected as the sole active wedge;
-Pilot 01 is specification-only; implementation, execution and evidence remain
-pending
+**Current decision:** ZIAAP Contract Alignment remains the sole active wedge.
+C0.5 executes one synthetic Pilot 01 slice; expert, legal, security, conventional
+baseline and recruitment evidence remain pending.
+
+## C0.5 — current executable milestone
+
+| Dimension | C0.5 evidence | Remaining gate |
+|---|---|---|
+| Product | Five-step buyer story leads with one acceptance/payment divergence and counsel repair | Unfamiliar-lawyer comprehension pending |
+| Technical | Process-local events, guarded commands, role projections, dependency invalidation, failed/passing retests and replay/scoring tests | No production persistence, identity or security evidence |
+| Legal | Runtime fixed to `legalEffect: none`; counsel approval and party acknowledgment separated | Participation, authority, confidentiality and professional-responsibility review pending |
+| Evaluation | Predeclared synthetic scorer and corruption cases; scripted conventional fixture | Named expert approval and genuine blinded lawyer review pending |
+| Recruitment | Explicit completion recommendation | **NOT READY** |
 
 ## C0 — current concept baseline
 
@@ -30,11 +40,11 @@ C1 remains a future, funding-dependent gate and is not implied by Sprint 0
 acceptance. Prototype planning requires an angel-financing decision and a new
 prototype charter.
 
-## Pilot 01 specification gate — not a maturity gate
+## Pilot 01 live gate — not satisfied by C0.5
 
 The [Pilot 01 Protocol](pilot-01-protocol.md) specifies the selected systems-
-integration MSA wedge. Its existence does not advance C0 or C1, implement the
-workflow or authorise real data or participants.
+integration MSA wedge. C0.5 implements only an internally authored executable
+fixture and does not authorise real data or participants.
 
 | Evidence | Current status |
 |---|---|

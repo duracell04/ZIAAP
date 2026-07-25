@@ -1,12 +1,13 @@
 # ZIAAP Maturity Model
 
-**Version:** 1.3
+**Version:** 1.4
 
-**Current level:** C0
+**Current level:** C0.5
 
 | Level | Name | Evidence required | Planned milestone |
 |---|---|---|---|
-| C0 | Interactive concept demonstrator | Coherent three-layer, six-gate synthetic journey, curated fixtures, honest limitations | Current repository |
+| C0 | Interactive concept demonstrator | Coherent three-layer, six-gate synthetic journey, curated fixtures, honest limitations | Completed baseline |
+| C0.5 | Lawyer-supervised executable vertical slice | Server-authoritative synthetic events, bilateral guards, role projections, counsel revision/retest and scoring harness | Current repository; pre-prototype milestone |
 | C1 | Review-grade concept demonstrator | Canonical state, truthful artifacts, structured contract integrity, clear funding roadmap | Sprint 4 |
 | P1 | Functional proof of concept | Persistent systems-integration matters, separate parties, real documents and live divergence proposals | Sprint 9, provisional |
 | P2 | Testable Contract Alignment prototype | Sealed responses, confirmation, scenario comparison, typed status, external-adoption boundary and exact version integrity | Sprint 19, provisional |
@@ -18,6 +19,8 @@
 
 - Maturity labels describe demonstrated evidence, not visual polish or ambition.
 - “High fidelity” at C0 and C1 means workflow and interaction fidelity only.
+- C0.5 proves synthetic protocol execution only. It is not P1/P2, a live pilot
+  or evidence that Sprints 1–19 are complete.
 - Internal conformance, expert review, field validation, and production evidence
   must remain distinct.
 - A later label cannot be used until every required gate has recorded evidence.

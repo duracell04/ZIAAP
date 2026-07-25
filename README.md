@@ -15,14 +15,15 @@ professionals or institutions are deferred architectural extensions.
 
 ## Current status
 
-This repository is a **C0 high-fidelity interactive concept demonstrator**, with
-high fidelity limited to workflow and interaction fidelity. It uses synthetic
-data, client-local resettable state, curated simulation fixtures, and optional
-live-unverified execution.
+This repository is a **C0.5 lawyer-supervised executable vertical slice**, with
+high fidelity limited to workflow and interaction fidelity. It uses only
+internally authored synthetic data, a resettable process-local event store,
+deterministic adapters and optional hosted execution restricted to synthetic
+material.
 
-It is not an implemented Contract Alignment product, externally validated
-system, arbitral institution, legal appointment, operative award process,
-production arbitration service, identity system, confidential matter store, or
+It is not a production Contract Alignment product, live pilot, externally
+validated system, arbitral institution, legal appointment, operative award
+process, identity system, confidential matter store, persistent service or
 predictor of a future dispute result.
 
 No current cost, speed, capacity, scalability, legal-effect or commercial
@@ -58,16 +59,17 @@ Box** and never presents a fictional result as an award. The
 product and validation specification; the [operating model](docs/product/operating-model.md)
 controls the deferred I0–I2 architecture.
 
-## Hyper-minimal public concept experiment
+## Executable public vertical slice
 
-`/demo` is a four-minute deterministic concept walkthrough using one synthetic
-clause. Align and Test scenarios illustrate the current Contract Alignment
-wedge. Structure dispute, Human review and Procedural record are labelled as
-deferred future architecture. The walkthrough makes no API or model call and
-stores resettable state in the browser session.
+`/demo` is a two-minute buyer story powered by the guarded Pilot 01 runtime:
+three clauses, five scenarios, independent answers, one material divergence,
+counsel revision and retesting. `/demo/reviewer` exposes role projections,
+events, dependencies, provenance, guards and synthetic evaluation evidence.
+Legacy public-stage URLs redirect to `/demo`; obsolete browser-session state is
+discarded.
 
-The deployed root redirects to this public walkthrough for a bounded pilot.
-The six-gate C0 expert experience remains available at `/reference`.
+The deployed root redirects to this public walkthrough. The six-gate expert
+experience remains available at `/reference` as deferred architecture.
 `/feedback` sends required-email research responses through FormSubmit under
 the [temporary feedback-pilot governance](docs/product/feedback-pilot-governance.md).
 Root publication is not evidence of comprehension, usability, legal-framing,
@@ -86,8 +88,8 @@ executionStatus:
 legalEffect: false
 ```
 
-Only `simulation_only` is available. `authoritative` and `validated` are
-reserved and unreachable in the current concept. A curated fixture is
+Only synthetic, non-production execution is available. `authoritative` and
+`validated` remain reserved and unreachable. A curated fixture is
 `illustrative_only`; a successful declared live call is
 `executed_unverified`; a live failure returns `failed` and never silently
 substitutes an illustrative success.
@@ -121,11 +123,11 @@ git diff --check
 
 ## Repository map
 
-- `app/` — App Router page, styles, and fail-closed route handlers
-- `components/` — opening, alignment, protocol, dispute, and dossier views
-- `lib/` — schemas, language, eligibility, hashing, transitions, and calculations
-- `data/` — curated synthetic fixture
-- `tests/` — schema, route, transition, firewall, calculation, and terminology tests
+- `app/` — App Router pages, styles, and fail-closed Route Handlers
+- `components/` — buyer walkthrough, reviewer mode, feedback and deferred reference views
+- `lib/pilot/` — Pilot 01 schemas, commands, events, adapters, projections and scoring
+- `data/` — synthetic Pilot 01 pack, evaluation manifest and baseline fixtures
+- `tests/` — transition, access, replay, scoring, route, UI and terminology tests
 - `docs/` — roadmap-era canonical documents, reference material, and review protocols
 
 ## Canonical documents

@@ -1,6 +1,6 @@
 # HCI and Information Architecture
 
-> Normative C0 interaction reference. Current product specification:
+> Normative C0.5 interaction reference. Current product specification:
 > [Pilot 01 Protocol](../product/pilot-01-protocol.md). Long-term model:
 > [ZIAAP Operating Model](../product/operating-model.md).
 
@@ -10,9 +10,9 @@ The opening communicates, in order:
 
 1. ZIAAP Contract Alignment and its systems-integration MSA scope;
 2. the Computational Private Ordering category thesis;
-3. C0 workflow-and-interaction-fidelity classification;
+3. C0.5 executable-slice and workflow-and-interaction-fidelity classification;
 4. party, facilitator, OpCo and future-neutral authority boundaries;
-5. Align and Test scenarios as the current wedge;
+5. Contract, Scenarios, Expectations, Divergence and Retest as the current wedge;
 6. I0, I1, I2 and the remaining gates as preserved future architecture; and
 7. synthetic, simulation-only, no-legal-effect limitations.
 
@@ -79,15 +79,15 @@ that private deliberation is excluded.
 
 ## 4. Public projection
 
-Public navigation remains Align / Test scenarios / Structure dispute / Human
-review / Procedural record. Align and Test scenarios are labelled ZIAAP
-Contract Alignment. The remaining steps are labelled future architecture.
-Future steps remain locked, completed steps are revisitable and Back/Forward
-preserves session state.
+Public navigation is Contract / Scenarios / Expectations / Divergence / Retest.
+All five form the narrow ZIAAP Contract Alignment story. Completed steps are
+revisitable and Back/Forward preserves the current provider view while the
+server event stream remains authoritative. `/demo/reviewer` contains
+progressively disclosed state, access, dependency, provenance and score detail.
 
-Small context labels map current steps to Gates 1 and 2 and future steps to
-Gates 4, 5 and 6 without requiring the user to learn the expert model. Gate 3
-is not implied to be current and no appointment interaction appears.
+Small context labels identify the Zero Instance without requiring the user to
+learn the expert model. I1/I2 and appointment interaction appear only in the
+preserved `/reference` architecture.
 
 ## 5. Semantic treatments
 

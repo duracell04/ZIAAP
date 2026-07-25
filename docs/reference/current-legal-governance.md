@@ -1,13 +1,16 @@
 # Current Legal and Governance Boundaries
 
-> Normative C0 framing reference, not legal advice or a legal opinion. See the
+> Normative C0.5 framing reference, not legal advice or a legal opinion. See the
 > [operating model](../product/operating-model.md).
 
 ## Current status
 
-The repository is synthetic, client-local, resettable, simulation-only and
+The repository is synthetic, process-local, resettable, simulation-only and
 without legal effect. It is not an arbitral institution, appointment service,
-confidential matter system, signature process or award process.
+confidential matter system, identity system, valid signature process or award
+process. The draft [C0.5 legal and commercial pack](../pilot-01/c0.5-legal-commercial-pack.md)
+records the unresolved participation, confidentiality, data, retention,
+professional-responsibility, incident, insurance and authority prerequisites.
 
 The AI Resolution Officer is governed software. A properly appointed human
 arbitrator retains procedural authority, independent judgment, responsibility

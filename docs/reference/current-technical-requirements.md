@@ -1,141 +1,102 @@
-# Current Concept Technical Requirements
+# C0.5 current technical requirements
 
-> Normative C0 technical reference. The
-> [Pilot 01 Protocol](../product/pilot-01-protocol.md) controls the proposed
-> Contract Alignment state and status model. The
-> [operating model](../product/operating-model.md) controls deferred layers,
-> gates and authority language.
+> Normative technical reference for the synthetic executable vertical slice.
+> The [Pilot 01 Protocol](../product/pilot-01-protocol.md) controls product and
+> evaluation scope; the [architecture note](../pilot-01/c0.5-architecture-and-transitions.md)
+> controls runtime details.
 
-## 1. Architecture boundary
+## Runtime boundary
 
-The application is a Next.js App Router concept demonstrator. State is
-synthetic, client-local and resettable. Public demo state is stored only in
-`sessionStorage`. Expert optional live execution uses existing fail-closed route
-handlers; the public walkthrough performs no model or application-API call.
-The optional feedback form is the sole public-path network exception and uses a
-native browser POST to the temporary FormSubmit processor.
+The Next.js App Router application exposes a process-local, resettable and
+non-production Pilot 01 runtime. `lib/pilot/` is separate from legacy
+`ContractState`. `PilotMatter` is reconstructed solely from immutable events in
+a lazily initialised server-side `EventSourcedMatterRepository`. The browser
+receives projections and may send only schema-validated commands.
 
-No backend persistence, authentication, identity, confidential matter store,
-signature, legal appointment, award or legal effect is implemented.
+No database, production persistence, authentication, identity verification,
+real payment, external invitation/email, cryptographic sealing, confidential
+matter environment, electronic signature, legal appointment or legal effect is
+implemented. Restart or demo reset loses the matter.
 
-This branch is documentation and public-language reconciliation only. It does
-not implement the Pilot 01 state machine, recruit participants, accept a real
-contract or run a pricing experiment.
+## Command contract
 
-## 2. Authoritative state
+Every command contains `commandId`, `expectedMatterVersion`, an opaque synthetic
+actor token, kind and validated payload. Guards fail closed for unauthorised or
+out-of-order action, stale versions/dependencies, incomplete confirmation or
+reveal, sealed-content mismatch, unconfirmed normalisation, terminal state and
+any attempt to set legal effect. Successful command IDs are idempotent.
 
-`ContractState` remains the expert reference state. Its operational
-`lifecycleStatus` values are retained for compatibility and readiness.
+Capabilities for participation, responses, reveal, counsel approval and party
+acknowledgment remain independent. `legalEffect` is a literal `none` throughout
+the runtime.
 
-The only material schema rename in this refactor is:
+## Integrity and projections
 
-- `proposedDetermination` → `reasoningMemorandum`;
-- `proposed_determination` → `reasoning_memorandum`; and
-- artifact `appointmentHash` → `configurationHash`.
+- Source documents and clause/scenario versions are immutable.
+- Original response, model proposal and confirmed meaning are separate.
+- Before reveal, parties see only their own raw response; shared/reviewer views
+  see status and digest.
+- Comparison consumes only current confirmed normalisations.
+- One shared release exposes identical content to both parties.
+- Upstream changes preserve originals, create invalidations and reject stale
+  dependency use.
+- Revisions create new objects and retest the same affected scenario.
+- Event and artifact SHA-256 digests detect change only; they do not attest
+  identity, runtime, signature, confidentiality or legal validity.
 
-The dispute’s existing `appointmentHash` binding remains unchanged.
+## Model boundary
 
-`MinimalDemoState` remains schema version 1 under
-`ziaap:minimal-demo:v1`; no field changed solely for terminology.
+The required `FixtureModelAdapter` is deterministic. Optional hosted execution
+uses AI SDK v6 structured output with a declared Zod schema, is synthetic-only,
+explicitly enabled and `executed_unverified`, and never silently falls back.
+The local/private adapter is a contract mock only. Models may propose scenario,
+materiality, normalisation, comparison, dependency and drafting objects but
+cannot call commands or mutate state.
 
-The Pilot 01 state sequence and orthogonal `recordKind` and `legalEffect`
-fields are specifications for a future authorised prototype. They do not
-silently redefine `ContractState` or create a second authoritative state in C0.
+The intended architecture is provider-flexible, protocol-authoritative and
+model-version-specific. Local/private and jurisdiction-specific deployment are
+future requirements, not current capabilities.
 
-## 3. Pure operating-model projections
+## User routes
 
-`lib/operating-model.ts` exposes:
+- `/` redirects to `/demo`;
+- `/demo`, `/demo/contract`, `/demo/scenarios`, `/demo/expectations`,
+  `/demo/divergence`, `/demo/retest` form the buyer story;
+- `/demo/reviewer` exposes safe protocol evidence;
+- old public stage values redirect to `/demo`;
+- `/reference` preserves deferred I0–I2 architecture; and
+- `/feedback` remains the separately governed FormSubmit research exception.
 
-- `getActiveMatterGate(state)`;
-- `getGateReadiness(state, gate)`;
-- `buildStructuredCaseState(state)`;
-- `buildReasoningMemorandumInput(state, configurationHash)`; and
-- `buildProceduralBlackBox(state)`.
+## Pilot APIs
 
-These functions derive meaning from structured state. They add no persisted
-lifecycle state.
+All pilot routes are Node runtime, `force-dynamic` and `no-store`:
 
-## 4. Structured case state
+- `POST /api/pilot/demo`;
+- `POST /api/pilot/demo/[matterId]/advance`;
+- `GET /api/pilot/matters/[matterId]`;
+- `POST /api/pilot/matters/[matterId]/commands`;
+- `GET /api/pilot/matters/[matterId]/review`; and
+- `GET /api/pilot/matters/[matterId]/record`.
 
-The case projection separates contract rules, Constitution identity, claims,
-defences, agreed and disputed facts, evidence, missing evidence, applicable
-rules, deterministic calculations, objections, uncertainty, possible
-dispositions and human-control events.
+The final record route fails before closure. Reviewer events exclude state
+snapshots so unrevealed raw party content is not exposed.
 
-The reasoning memorandum is derived from this state and never replaces it.
-Sealed settlement terms, concessions and responses are excluded from memorandum
-input.
+## Verification
 
-## 5. Constitution and configuration integrity
+Automated evidence covers success and terminal branches, refusal, withdrawal,
+authority, concurrency, idempotency, access projections, reveal attacks,
+sealed-content mismatch, dependency staleness/invalidation, event replay,
+adapter parity, scoring mutations, revision/retest, legal status and routes.
 
-The Constitution is the versioned software control plane. Behavior-affecting
-changes increment its version and invalidate scenario artifacts, the
-configuration manifest, simulated acknowledgements, dispute binding, reasoning
-memorandum and fictional human-decision state.
-
-The configuration manifest and SHA-256 digest support only internal change
-detection. They do not attest provider execution, build, dependencies, runtime,
-identity, signature or legal effect.
-
-## 6. Procedural black box
-
-The black-box projection is generated from ledger events and includes
-configuration identity, party objections and human-control markers. It omits
-the text of fictional preliminary assessments and rationales, and marks
-`privateDeliberationIncluded: false`.
-
-It is not an award, legal record, runtime attestation or proof of validity.
-
-## 7. Route stability
-
-The following user routes remain stable:
-
-- `/` (server redirect to `/demo`);
-- `/reference`;
-- `/demo`;
-- `/demo/align`;
-- `/demo/test`;
-- `/demo/dispute`;
-- `/demo/review`;
-- `/demo/outcome`; and
-- `/feedback`.
-
-Existing route-handler paths also remain stable. `/api/dispute-preview` now
-returns a reasoning-memorandum schema without changing its URL.
-
-## 8. Execution status and failure
-
-Only `simulation_only` is available. `authoritative` and `validated` remain
-reserved and unreachable.
-
-Curated fixtures are `illustrative_only`; successful declared live calls are
-`executed_unverified`; failures are `failed` and never silently replaced with a
-successful fixture.
-
-The route binds any live reasoning memorandum to the server-recomputed
-configuration hash rather than accepting a model-supplied hash.
-
-## 9. Verification
-
-Automated coverage must include gate ordering and mapping, readiness,
-invalidation, structured case content, sealed-settlement isolation,
-reasoning-memorandum authority, human pre-assessment order, human controls,
-event-derived black box, route stability, public persistence, no public model
-or application-API calls, native feedback-form boundaries, Pilot 01 protocol
-contracts, the current/future public split, terminology and claim
-qualifications.
-
-Required commands:
-
-```bash
-pnpm typecheck
-pnpm lint
-pnpm test
-pnpm build
+```powershell
+pnpm.cmd typecheck
+pnpm.cmd lint
+pnpm.cmd test
+pnpm.cmd build
 git diff --check
 ```
 
-Local Windows PowerShell execution may use `pnpm.cmd` for these commands.
-
-Browser verification covers `/`, `/reference`, the complete `/demo` path and
-`/feedback` at desktop, laptop, tablet and 390 px, including console inspection.
+Browser review covers the complete buyer path and reviewer mode at desktop,
+tablet and 390 px, keyboard focus, Back/Forward, reset, network failure and
+console errors. Machine evidence does not establish expert approval, legal
+validity, security, usability or recruitment readiness.

@@ -14,20 +14,20 @@ pnpm.cmd install --frozen-lockfile
 pnpm.cmd dev
 ```
 
-Open `http://localhost:3000`, verify the C0 concept label and synthetic boundary,
+Open `http://localhost:3000`, verify the C0.5 executable-slice label and synthetic boundary,
 then reset before the reviewer begins.
 
 ## Critical path
 
-1. Opening and unassisted proposition
-2. Gate 1 Alignment and exact-version confirmation
-3. Gate 2 Configuration: Constitution control plane and scenario testing
-4. Gate 3 Appointment & Configuration Freeze
-5. Gate 4 structured Case Production and settlement firewall
-6. Gate 5 preliminary human review, reasoning memorandum, and human controls
-7. Gate 6 Simulated Outcome & Procedural Black Box
-8. Disabled live execution and deliberate recovery
-9. Reset
+1. Opening and unassisted Zero Instance proposition
+2. `/demo/contract`: six-document hierarchy and three-clause scope
+3. `/demo/scenarios`: five ranked synthetic scenarios
+4. `/demo/expectations`: independent sealing and correction
+5. `/demo/divergence`: bilateral symmetric reveal
+6. `/demo/retest`: failed first and passing second revision
+7. `/demo/reviewer`: projections, events, dependencies, provenance and score
+8. Back/Forward, deliberate network failure and recovery
+9. Reset; then confirm `/reference` remains deferred architecture
 
 ## Required checks
 
@@ -35,11 +35,12 @@ then reset before the reviewer begins.
 - Keyboard focus remains visible and controls remain operable.
 - Authority, execution status, provenance, and legal-effect boundaries remain
   visible on consequential artifacts.
-- No settlement proposal content appears in reasoning-memorandum input or
-  merits-facing artifacts.
-- The black box is event-derived and excludes private fictional deliberation.
-- The reviewer can distinguish the structured case state from the advisory
-  memorandum.
+- Before reveal, no counterparty original or confirmed meaning appears in the
+  other party or reviewer projection.
+- Buyer screens do not expose hidden payment, invitation or event machinery.
+- Reviewer events contain safe metadata and snapshot digests, not unrevealed
+  raw response snapshots.
+- Reset discards the current process-local matter and obsolete session state.
 - The reviewer is not coached on maturity, process-twin, software-role, or human
   authority questions before answering.
 

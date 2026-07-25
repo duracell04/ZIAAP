@@ -79,7 +79,7 @@ a record has guaranteed evidentiary or legal effect.
 | Use | Meaning | Commercial status |
 |---|---|---|
 | ZIAAP Contract Alignment | Scenario-based pre-signature alignment for selected systems-integration MSA clauses | Current product |
-| Pilot 01 | A specified but not yet authorised two-track validation programme for Contract Alignment | Current specification only |
+| Pilot 01 | A specified validation programme for Contract Alignment with one synthetic C0.5 executable slice | Live activity not authorised |
 | Structured alignment state | The authoritative technical representation of responses, confirmations, divergences, legal-status fields, provenance and supersession | Current product model |
 | I0 - Flight Plan | Gate 1 Alignment and Gate 2 Configuration before conflict | Current architectural layer; Pilot 01 exercises only the Contract Alignment wedge |
 | I1 - Cockpit | Gate 3 Appointment & Configuration Freeze and Gate 4 Case Production | Deferred future architecture |
@@ -90,10 +90,10 @@ a record has guaranteed evidentiary or legal effect.
 | Procedural black box | Event-derived record excluding private human deliberation | Deferred dispute architecture |
 | Simulated Outcome & Procedural Black Box | Required C0 label for Gate 6 | Future-extension simulation |
 
-The public experience keeps five navigation steps. **Align** and **Test
-scenarios** represent the current product. **Structure dispute**, **Human
-review** and **Procedural record** are visibly labelled future extensions. Gate
-3 is not represented as part of the current public product.
+The public experience keeps five navigation steps: **Contract**, **Scenarios**,
+**Expectations**, **Divergence** and **Retest**. They represent the narrow
+current product story. Deferred I1/I2 architecture remains at `/reference` and
+is not an entry point or current service.
 
 ## 5. Visual character
 
