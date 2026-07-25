@@ -1,5 +1,10 @@
 # ZIAAP Review-Candidate Internal Verification Report
 
+> Historical, non-normative verification evidence for the frozen
+> review-candidate tag. The
+> [ZIAAP Operating Model](../product/operating-model.md), current charter and
+> scorecard supersede its lifecycle and artifact language.
+
 - **Verification date:** 2026-07-12 (Europe/Zurich)
 - **Candidate:** `prototype-showcase-v1.0-review-candidate`
 - **Lifecycle:** `simulation_only`

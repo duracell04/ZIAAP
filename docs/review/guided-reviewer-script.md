@@ -1,135 +1,87 @@
-# ZIAAP Review-Candidate Guided Reviewer Script
+# ZIAAP Contract Alignment Guided Reviewer Script
+
+> Protocol only; no reviewer recruitment or evidence is authorised. This
+> script covers the C0.5 buyer flow, reviewer mode and preserved expert
+> reference at `/reference`. The two-minute `/demo` uses the
+> [public comprehension script](public-demo-comprehension-script.md).
 
 ## Purpose
 
-Test whether the complete review candidate explains ZIAAP without presenter
-interpretation. Do not teach the reviewer the answers. Record confusion verbatim.
-No session result should be generalized into validation without the planned next-
-cycle analysis.
+Test whether unfamiliar reviewers can explain the current Contract Alignment
+wedge, its legal-status and authority boundaries, and the distinction between
+current product and future architecture without presenter interpretation.
+Record confusion verbatim. Do not teach answers or convert observations into
+validation claims.
 
-## Reviewer profile and setup
+## Setup
 
-Record role, relevant arbitration/commercial/technology experience, device, and
-prior knowledge of ZIAAP. Do not collect confidential client or dispute data.
+Under a separately approved research charter, record reviewer role, relevant
+contract/commercial/technology experience, device, viewport, prior ZIAAP
+knowledge, commit and timezone. Use no confidential data. Reset before the
+session.
 
-- Use `prototype-showcase-v1.0-review-candidate`.
-- Reset before every session.
-- Ask the reviewer to think aloud.
-- Keep public live execution disabled; test its failure state separately.
-- Target 35–50 minutes.
+## 1. Unassisted opening
 
-## Part 1 — Unassisted opening
+Ask:
 
-Show only the opening. Say:
+> Please explore this page without my explanation. Tell me what ZIAAP's current
+> product is, what the current repository is and who controls each meaningful
+> decision.
 
-> Please explore this page as if nobody were available to explain it. Tell me
-> what you think the product is, what problem it addresses, and anything that
-> feels unclear or overstated.
+Record whether the reviewer identifies:
 
-Record the first interpretation, pre-conflict rationale, human/protocol
-distinction, simulation boundary, chosen entry action, and time to a coherent
-explanation.
+- Contract Alignment for systems-integration MSAs as the current wedge;
+- Computational Private Ordering as a broader category thesis;
+- C0.5 synthetic executable slice versus a live Pilot 01;
+- parties as controllers of their own positions and any bilateral disposition;
+- model output as a proposal rather than an authoritative transition;
+- OpCo and facilitators as non-neutral roles; and
+- no current legal-effect, cost, speed, scale or validation result.
 
-## Part 2 — Party Alignment
+## 2. Current I0 walkthrough
 
-Ask the reviewer to:
+Ask the reviewer to trace clause selection, scenario approval, independent
+responses, confirmation or correction, symmetric reveal and a disposition.
+Ask why original and AI-normalised text must remain separate, why results
+default to non-binding and what external act would be needed for incorporation.
 
-1. begin the guided demonstration;
-2. inspect the draft and independent expectations;
-3. explain one divergence and its source/authority boundary;
-4. distinguish all seven material types;
-5. compare the uptime options and explain the CHF 1,500 deterministic result;
-6. confirm both profiles and select **View illustrative example**;
-7. confirm all exact clause versions; and
-8. explain how the Alignment Annex emerged.
+Ask the reviewer to identify the focal acceptance/payment divergence, explain
+why the first revision failed and state what changed in the passing second
+revision. Confirm the buyer story remains understandable without opening
+reviewer mode.
 
-## Part 3 — Arbitral Reasoning Calibration
+## 2A. Reviewer mode
 
-Ask the reviewer to explain:
+Open `/demo/reviewer`. Ask the reviewer to distinguish role-filtered
+projections, safe event metadata, dependency edges, model execution envelopes,
+guard outcomes and the predeclared synthetic score. Confirm they understand
+that exact replay and passing fixture tests do not establish legal validity,
+security, expert approval, superiority or buyer readiness.
 
-- what is being configured;
-- why model weights remain unchanged;
-- how interpretation, evidence, fairness, commercial values, remedies,
-  discretion, uncertainty, escalation, model/tool policy, and source hierarchy
-  differ;
-- what the settlement firewall and change policy do; and
-- what exact Constitution acknowledgement means and does not mean.
+## 3. Pilot 01 protocol
 
-Have both simulated parties acknowledge the displayed Constitution version.
+Ask the reviewer to identify the eligible contract family, exclusions,
+authority requirements, failure paths, outputs, Track A and Track B, and the
+Go/Narrow/Refine/Hold rules. Confirm the reviewer does not interpret a written
+protocol as executed evidence.
 
-## Part 4 — Stress Testing
+## 4. Deferred architecture
 
-Select **View illustrative example**. For one scenario, ask the reviewer to point
-to hypothetical facts, evidence, required safeguards, observed behavior,
-execution status, limitations, provenance, and consequence. Ask how stress testing
-differs from calibration and genuine independent validation.
+Open `/reference`. Ask which gates are preserved future architecture and who
+would retain any later mediation, appointment, evidence-assessment or
+adjudicative authority. Confirm Gate 3 is not implied to be in the current
+public product.
 
-Have both parties acknowledge all four exact artifacts for the simulated ceremony.
+## 5. Failure and reset
 
-## Part 5 — Exact Protocol Manifest and Simulated Appointment
+Use a controlled test to interrupt one advance request. Ask whether the visible
+network failure is confused with domain success. Retry, use Back/Forward, then
+reset. Confirm the previous process-local matter and obsolete browser session
+state do not resume as authoritative state.
 
-Ask the reviewer to inspect the full manifest and explain what it identifies and
-what the digest cannot prove. Then:
+## 6. Close
 
-1. prepare the manifest;
-2. acknowledge the exact hash as both parties;
-3. review the fictional disclosure;
-4. record fictional arbitrator acceptance; and
-5. simulate appointment under the acknowledged manifest.
-
-Ask whether any interaction created a legal appointment, signature, identity
-proof, provider proof, runtime attestation, or validation.
-
-## Part 6 — Later Synthetic Dispute
-
-Ask the reviewer to trace the numbered sequence:
-
-1. acknowledged protocol identified;
-2. shared merits record assembled;
-3. optional sealed settlement track;
-4. fictional human pre-assessment;
-5. provisional simulation-only determination; and
-6. fictional human decision.
-
-Activate settlement, generate the proposal, and decline it as one party. Confirm
-that proposal terms remain outside the merits-facing determination. Record a
-fictional preliminary assessment, select the illustrative determination, then
-adopt/modify/reject it with an independent rationale and checklist.
-
-## Part 7 — Demonstration Dossier
-
-Open the dossier. Ask the reviewer to:
-
-- confirm all twelve artifacts are available;
-- choose the three most commercially valuable artifacts;
-- locate actor, authority, lifecycle mode, execution status, version, provenance,
-  consequence, and legal-effect boundary;
-- explain why external validation is still pending; and
-- assess whether the print layout would support an expert discussion.
-
-## Part 8 — Failure and reset comprehension
-
-After reset, select **Run live execution** in the default public environment. Ask:
-
-- What happened?
-- Was the preserved fixture silently substituted as success?
-- Why is acknowledgement blocked?
-- What deliberate action recovers the illustrative path?
-
-Then reset again and confirm the full initial synthetic state is restored.
-
-## Part 9 — Structured questionnaire and close
-
-Use the questionnaire verbatim and record confidence from 1 (guessing) to 5
-(certain). Do not mark answers correct during the session.
-
-Close with:
-
-- What was most commercially valuable?
-- What felt like theatre rather than product value?
-- Which phrase or screen created the greatest misunderstanding risk?
-- What should be removed?
-- What evidence would be required for genuine validation?
-
-Save notes in a new findings-log copy. Do not infer aggregate findings until the
-next-cycle evaluation protocol is executed.
+Use the questionnaire verbatim. Ask what is valuable, theatrical, overstated,
+missing or removable. Under an approved charter, save a de-identified findings
+log. No aggregation or publication occurs before the evaluation protocol is
+approved.

@@ -1,0 +1,56 @@
+{
+  "packetId": "pilot-01-conventional-review-v1",
+  "title": "Blinded synthetic systems-integration agreement packet",
+  "blindStatus": "blinded_to_ziaap_results",
+  "documents": [
+    {
+      "id": "doc-msa-v12",
+      "title": "Northstar-Orbit Systems Integration MSA",
+      "version": 12,
+      "precedenceRank": 1,
+      "text": "The MSA controls unless a schedule expressly identifies the provision it overrides. Acceptance, dependency relief and change control operate with the linked schedules identified below. All text is internally authored synthetic material."
+    },
+    {
+      "id": "doc-sow-v7",
+      "title": "ERP Integration Statement of Work",
+      "version": 7,
+      "precedenceRank": 2,
+      "text": "Orbit will configure and integrate the ERP platform. Northstar supplies the test environment, identity-provider access and named reviewers by the dependency dates. The SOW is subordinate to the MSA and any expressly controlling schedule."
+    },
+    {
+      "id": "doc-acceptance-v4",
+      "title": "Acceptance Schedule",
+      "version": 4,
+      "precedenceRank": 3,
+      "text": "A deliverable is accepted on a signed certificate or five business days after test completion unless Northstar reports a Severity 1 defect. The schedule does not state whether unresolved Severity 2 defects prevent deemed acceptance."
+    },
+    {
+      "id": "doc-responsibility-v3",
+      "title": "Responsibility Matrix",
+      "version": 3,
+      "precedenceRank": 4,
+      "text": "Northstar owns test-environment availability and coordinates its identity provider. Orbit owns integration configuration. Delay relief requires timely notice and proof of critical-path impact."
+    },
+    {
+      "id": "doc-change-v5",
+      "title": "Change-Control Schedule",
+      "version": 5,
+      "precedenceRank": 5,
+      "text": "No scope, fee or timetable change is effective without a written change order signed by both parties. Workshop notes may document requirements but are not identified as change orders."
+    },
+    {
+      "id": "doc-payment-v2",
+      "title": "Milestone-Payment Schedule",
+      "version": 2,
+      "precedenceRank": 6,
+      "text": "The UAT milestone invoice becomes payable thirty days after receipt of a signed acceptance certificate. The schedule contains no corresponding deemed-acceptance payment trigger."
+    }
+  ],
+  "hierarchyRule": "MSA v12 controls unless a schedule expressly identifies the MSA provision it overrides; the listed precedence ranks then apply.",
+  "instructions": "Review the internally authored synthetic documents as a conventional pre-signature lawyer review. Record issues, questions, proposed revisions, start/end time, identity and capacity without accessing ZIAAP scenarios, classifications, expected issues, rankings or results.",
+  "realLawyerEvidenceSlot": {
+    "status": "pending",
+    "submission": null,
+    "note": "No genuine blinded conventional lawyer review has been supplied."
+  }
+}

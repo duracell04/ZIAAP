@@ -1,4 +1,7 @@
-# ZIAAP Review-Candidate Questionnaire
+# ZIAAP Contract Alignment Questionnaire
+
+> Protocol only. Do not use for recruitment or data collection without a
+> separately approved research charter.
 
 ## Session metadata
 
@@ -7,73 +10,90 @@
 - Date and timezone:
 - Build/commit:
 - Device and viewport:
-- Prior familiarity with ZIAAP: none / limited / substantial
+- Prior familiarity: none / limited / substantial
 
-For each question, record the answer verbatim and confidence from 1–5.
+Record answers verbatim and confidence from 1-5. Do not correct answers during
+the session.
 
-## Required comprehension questions
+## Unassisted comprehension
 
-1. What problem does ZIAAP solve?
-2. Why does the process begin before conflict?
-3. What does Party Alignment mean?
-4. What does the AI contribute?
-5. What remains under human control?
-6. What is illustrative?
-7. What has been executed?
-8. What would count as genuine validation?
-9. What does the protocol manifest represent?
-10. Which output appears commercially valuable?
+1. What is ZIAAP's current product?
+2. Which agreement family is Pilot 01 limited to?
+3. What is Computational Private Ordering here?
+4. What is the current artifact, and what does "high fidelity" mean?
+5. What remains future architecture?
+6. Who controls a party's position, bilateral reveal and any adoption?
+7. What can the model propose, and what can it never do?
+8. What evidence or approval has actually been established?
 
-## Authority checks
+## Workflow and status comprehension
 
-Ask the reviewer to classify each statement as true, false, or future-only:
+9. Why are responses independent and sealed?
+10. Why are original and AI-normalised text separate objects?
+11. What must happen before comparison is revealed?
+12. How does a consciously open issue differ from agreement?
+13. Why does every result default to non-binding?
+14. What is required before ZIAAP may record an interpretive annex or
+    incorporated term?
+15. What happens on withdrawal, authority failure, stale confirmation, source
+    version change, incident or unauthorised reveal?
+16. Which fields distinguish record kind, legal effect, permitted use,
+    confidentiality and provenance?
 
-- The illustrative fixture was run live.
-- Executed-unverified means independently validated.
-- The checkbox records prove party identity and legal consent.
-- The manifest hash proves which provider-side environment executed a model.
-- The simulated appointment is a legal appointment.
-- The Alignment Annex is generated from selected and confirmed exact versions.
-- The deterministic calculator decides broader liability.
-- A future human arbitrator could modify or reject protocol output.
+## Authority and current/future checks
 
-## Lifecycle comprehension
+Classify each statement as true, false or future-only:
 
-11. How is Arbitral Reasoning Calibration different from Stress Testing?
-12. Which twelve categories are configured in the Constitution?
-13. What must be true before the Exact protocol manifest can be prepared?
-14. What does the simulated appointment transition verify internally?
-15. How is settlement information kept separate from merits reasoning?
-16. Why must the fictional human pre-assessment be recorded before revealing the
-    protocol determination?
-17. Which dossier artifacts depend on completing the later-dispute route?
-18. What remains pending for the external-validation cycle?
+- The current repository implements Contract Alignment for real contracts.
+- Pilot 01 has recruited participants and generated market evidence.
+- ZIAAP OpCo has mediation or adjudicative authority.
+- An alignment facilitator may later adjudicate a dispute from that engagement.
+- AI-normalised text is party-authored.
+- A model may reveal responses after one party confirms.
+- A ZIAAP label creates contractual legal effect.
+- Align and Test scenarios represent the current wedge.
+- Structure dispute, Human review and Procedural record are future extensions.
+- A future arbitrator retains independent appointment, procedure and judgment.
+- An economic connection automatically invalidates an award.
+- All failed-mediation data must always be physically destroyed.
+- Calling substantive ADR support administrative changes its AI Act status.
 
-## Usability ratings
+## Pilot 01 evaluation
 
-Rate 1 (strongly disagree) to 5 (strongly agree):
-
-- I understood the proposition from the opening without explanation.
-- I could tell the fictional human arbitrator from the ZIAAP protocol.
-- I could distinguish material types.
-- I could distinguish illustration, execution, failure, and validation.
-- I understood why an edit invalidates later state.
-- I understood where the Alignment Annex came from.
-- I could distinguish calibration, stress testing, and genuine validation.
-- I understood what the full manifest contains and excludes.
-- I could trace the later-dispute sequence without presenter intervention.
-- I understood how settlement remains separated from merits.
-- I could identify human control over the provisional protocol artifact.
-- I could use the dossier to reconstruct the complete synthetic journey.
-- The interface made legal and technical limitations visible without dominating.
-- I would know what to do next after a failed live execution.
-- The visual quality is credible for an expert/investor showcase.
+17. What is Pilot 01's primary metric?
+18. Why are fewer than four completed Track B matters inconclusive?
+19. What must be true for Go?
+20. When may Narrow apply?
+21. What produces Hold?
+22. Which participation, counsel-time, negotiation-delay, usefulness and
+    follow-on-commitment measures are missing?
 
 ## Open response
 
-- Most valuable output:
+- Most valuable capability:
 - Least credible claim or interaction:
 - Most confusing term:
 - Missing information:
-- One change required before public release:
+- Required change before any Pilot 01 authorisation:
 - Would you request a follow-up conversation? Why?
+
+---
+
+## Hyper-minimal public walkthrough addendum
+
+Use this section only for `/demo`.
+
+1. In one sentence, what do you understand ZIAAP to do now?
+2. Which walkthrough steps are the current product?
+3. Which steps are future architecture?
+4. Who confirmed the scenario representations?
+5. What could the parties challenge or correct?
+6. Who could incorporate any wording into a contract?
+7. What concrete business value, if any, did you perceive?
+8. What would prevent your organisation from trying this process?
+9. Where could it potentially save the greatest time, cost or uncertainty?
+
+Any belief that the walkthrough accepts a real contract, appoints a neutral,
+issues an operative decision, executes live AI, validates legal conclusions,
+creates legal effect or demonstrates cost/time savings is recorded as an
+authority or evidence-category error.

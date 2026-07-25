@@ -1,14 +1,15 @@
 import { describe, expect, it } from "vitest";
 import { getDemoState } from "@/lib/demo-data";
 import type { ContractState, ExecutionStatus } from "@/lib/case-model";
+import { buildReasoningMemorandumInput } from "@/lib/operating-model";
 import {
-  allStressTestsAcknowledged, buildAdjudicationInput, buildProtocolManifest, canSimulateAppointment,
-  canonicalize, computeProtocolHash, invalidateProtocolState, prepareProtocolManifest,
+  allStressTestsAcknowledged, buildProtocolManifest, canSimulateAppointment,
+  canonicalize, computeProtocolHash, invalidateProtocolState, partyAlignmentReady, prepareProtocolManifest,
   simulateAppointmentTransition,
 } from "@/lib/protocol";
 
 function artifact(id: string, executionStatus: ExecutionStatus = "illustrative_only") {
-  return { summary: "Observed behavior", behavior: "Preserved safeguards", safeguardsObserved: ["notice"], outcome: "Illustrative outcome", limitations: ["Not independently evaluated"], artifactId: id, executionStatus, materialStatus: "calibration_result" as const, actor: "Showcase curator", version: "1.0", provenance: "Synthetic test fixture", consequence: "Simulation acknowledgement only", legalEffect: false as const };
+  return { summary: "Observed behavior", behavior: "Preserved safeguards", safeguardsObserved: ["notice"], outcome: "Illustrative outcome", limitations: ["Not independently evaluated"], artifactId: id, executionStatus, materialStatus: "calibration_result" as const, actor: "Concept curator", version: "1.0", provenance: "Synthetic test fixture", consequence: "Simulation acknowledgement only", legalEffect: false as const };
 }
 
 function readyState() {
@@ -49,6 +50,27 @@ describe("simulation-only exact protocol manifest", () => {
     state.calibrationScenarios[0].selectedArtifactId = "live";
     state.calibrationScenarios[0].simulatedAcknowledgements = { supplier: "live", customer: "live" };
     expect(allStressTestsAcknowledged(state.calibrationScenarios)).toBe(true);
+  });
+
+  it("derives Gate 1 readiness from both profiles, eligible analysis, and every exact clause version", () => {
+    const complete = readyState();
+    expect(partyAlignmentReady(complete)).toBe(true);
+
+    for (const partyId of ["supplier", "customer"]) {
+      const state = readyState();
+      state.parties.find((party) => party.id === partyId)!.confirmed = false;
+      expect(partyAlignmentReady(state), `${partyId} profile`).toBe(false);
+    }
+
+    for (const topic of complete.decisions.map((decision) => decision.topic)) {
+      const state = readyState();
+      state.decisions.find((decision) => decision.topic === topic)!.confirmations.customer = null;
+      expect(partyAlignmentReady(state), `${topic} clause`).toBe(false);
+    }
+
+    const failedAnalysis = readyState();
+    failedAnalysis.analysis.metadata.executionStatus = "failed";
+    expect(partyAlignmentReady(failedAnalysis)).toBe(false);
   });
 
   it("blocks failed execution acknowledgement and manifest preparation", async () => {
@@ -106,7 +128,7 @@ describe("simulation-only exact protocol manifest", () => {
   it("constructs adjudication input without sealed settlement content", () => {
     const state = getDemoState();
     state.settlement.proposal = { id: "sealed", label: "System-generated, non-binding settlement proposal", terms: ["SECRET TERM"], basis: "SECRET CONCESSION", sourceScope: "Shared case record only", materialStatus: "sealed_settlement" };
-    const serialized = JSON.stringify(buildAdjudicationInput(state, "sha256:test"));
+    const serialized = JSON.stringify(buildReasoningMemorandumInput(state, "sha256:test"));
     expect(serialized).not.toContain("SECRET TERM"); expect(serialized).not.toContain("SECRET CONCESSION");
   });
 });
